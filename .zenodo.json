@@ -1,0 +1,10 @@
+{
+  "title": "İzah edilə bilən kredit riski sistemi (XAI): kod və veb tətbiq",
+  "description": "Code, reproducible Colab notebook and browser-based web application (exact TreeSHAP in JavaScript) accompanying the article on explainable AI methods in machine learning algorithms, with a credit risk case study on the German Credit dataset.",
+  "creators": [
+    {"name": "Sadıqov, Xəqani", "affiliation": "Azərbaycan Dövlət İqtisad Universiteti (UNEC)"}
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": ["explainable AI", "SHAP", "LIME", "credit risk", "XGBoost"]
+}

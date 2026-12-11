@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Bu proqram təminatından istifadə etsəniz, zəhmət olmasa ona istinad edin."
+title: "İzah edilə bilən kredit riski sistemi (XAI): kod və veb tətbiq"
+authors:
+  - family-names: "Sadıqov"
+    given-names: "Xəqani"
+    affiliation: "Azərbaycan Dövlət İqtisad Universiteti (UNEC)"
+version: "1.1.0"
+date-released: "2026-12-11"
+license: MIT
+keywords:
+  - explainable AI
+  - SHAP
+  - LIME
+  - credit risk
+  - XGBoost
